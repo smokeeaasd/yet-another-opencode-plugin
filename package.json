@@ -1,0 +1,36 @@
+{
+  "name": "yet-another-opencode-plugin",
+  "version": "0.1.1",
+  "description": "Yet another opencode plugin for lean, direct AI workflows.",
+  "type": "module",
+  "module": "dist/plugin.mjs",
+  "main": "dist/plugin.mjs",
+  "bin": {
+    "yet-another-opencode-plugin": "dist/cli.mjs"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "prepublishOnly": "bun run build && bun test"
+  },
+  "keywords": ["opencode", "plugin", "review", "agent", "skills"],
+  "license": "MIT",
+  "author": "smokeeaasd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smokeeaasd/yet-another-opencode-plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/smokeeaasd/yet-another-opencode-plugin/issues"
+  },
+  "homepage": "https://github.com/smokeeaasd/yet-another-opencode-plugin#readme",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "citty": "^0.2.2",
+    "jsonc-parser": "^3.3.1"
+  }
+}
